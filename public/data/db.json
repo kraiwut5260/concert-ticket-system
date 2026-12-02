@@ -1,0 +1,447 @@
+{
+  "users": [
+    {
+      "userId": "USR001",
+      "email": "admin@concert.th",
+      "password": "admin123",
+      "firstName": "Admin",
+      "lastName": "System",
+      "phone": "0800000001",
+      "status": "ACTIVE",
+      "roleCodes": ["ADMIN"]
+    },
+    {
+      "userId": "USR002",
+      "email": "organizer@concert.th",
+      "password": "org123",
+      "firstName": "Nattapong",
+      "lastName": "Events",
+      "phone": "0800000002",
+      "status": "ACTIVE",
+      "roleCodes": ["ORGANIZER"]
+    },
+    {
+      "userId": "USR003",
+      "email": "staff@concert.th",
+      "password": "staff123",
+      "firstName": "Suda",
+      "lastName": "Checkin",
+      "phone": "0800000003",
+      "status": "ACTIVE",
+      "roleCodes": ["STAFF"]
+    },
+    {
+      "userId": "USR004",
+      "email": "customer@concert.th",
+      "password": "cust123",
+      "firstName": "Arisa",
+      "lastName": "Wong",
+      "phone": "0812345678",
+      "status": "ACTIVE",
+      "roleCodes": ["CUSTOMER"],
+      "customerId": "CUS001"
+    },
+    {
+      "userId": "USR005",
+      "email": "demo@concert.th",
+      "password": "demo123",
+      "firstName": "Demo",
+      "lastName": "User",
+      "phone": "0899999999",
+      "status": "ACTIVE",
+      "roleCodes": ["CUSTOMER"],
+      "customerId": "CUS002"
+    }
+  ],
+  "roles": [
+    { "roleId": "ROL001", "roleCode": "ADMIN", "roleName": "System Administrator" },
+    { "roleId": "ROL002", "roleCode": "ORGANIZER", "roleName": "Event Organizer" },
+    { "roleId": "ROL003", "roleCode": "STAFF", "roleName": "Check-in Staff" },
+    { "roleId": "ROL004", "roleCode": "CUSTOMER", "roleName": "Customer" }
+  ],
+  "customers": [
+    {
+      "customerId": "CUS001",
+      "firstName": "Arisa",
+      "lastName": "Wong",
+      "phone": "0812345678",
+      "email": "customer@concert.th"
+    },
+    {
+      "customerId": "CUS002",
+      "firstName": "Demo",
+      "lastName": "User",
+      "phone": "0899999999",
+      "email": "demo@concert.th"
+    }
+  ],
+  "organizers": [
+    {
+      "organizerId": "ORG001",
+      "organizerName": "Thunder Live Entertainment",
+      "taxId": "0105558123456",
+      "contactEmail": "contact@thunderlive.co.th",
+      "phone": "022001111"
+    },
+    {
+      "organizerId": "ORG002",
+      "organizerName": "Bangkok Sound Collective",
+      "taxId": "0105558987654",
+      "contactEmail": "hello@bkksound.com",
+      "phone": "022002222"
+    }
+  ],
+  "artists": [
+    {
+      "artistId": "ART001",
+      "artistName": "LUNA WAVE",
+      "description": "Indie-pop sensation with cinematic live shows",
+      "genre": "Indie Pop",
+      "imageUrl": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&q=80"
+    },
+    {
+      "artistId": "ART002",
+      "artistName": "NIGHT PARADE",
+      "description": "Electronic duo known for immersive light performances",
+      "genre": "Electronic",
+      "imageUrl": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&q=80"
+    },
+    {
+      "artistId": "ART003",
+      "artistName": "THE ECHOES",
+      "description": "Alternative rock band from Chiang Mai",
+      "genre": "Rock",
+      "imageUrl": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80"
+    },
+    {
+      "artistId": "ART004",
+      "artistName": "SOUL RIVER",
+      "description": "R&B / Soul with full orchestra arrangement",
+      "genre": "R&B",
+      "imageUrl": "https://images.unsplash.com/photo-1514320291840-b9a56c28f5b7?w=800&q=80"
+    },
+    {
+      "artistId": "ART005",
+      "artistName": "CITY LIGHTS",
+      "description": "Thai pop stars hitting the stadium circuit",
+      "genre": "Pop",
+      "imageUrl": "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=800&q=80"
+    }
+  ],
+  "venues": [
+    {
+      "venueId": "VEN001",
+      "venueName": "Impact Arena",
+      "address": "Muang Thong Thani, Nonthaburi",
+      "city": "Nonthaburi",
+      "capacity": 12000
+    },
+    {
+      "venueId": "VEN002",
+      "venueName": "Thunder Dome",
+      "address": "Muang Thong Thani, Nonthaburi",
+      "city": "Nonthaburi",
+      "capacity": 5000
+    },
+    {
+      "venueId": "VEN003",
+      "venueName": "CentralWorld Live",
+      "address": "Ratchadamri Rd, Bangkok",
+      "city": "Bangkok",
+      "capacity": 3500
+    },
+    {
+      "venueId": "VEN004",
+      "venueName": "Chiang Mai Hall",
+      "address": "Chang Klan, Chiang Mai",
+      "city": "Chiang Mai",
+      "capacity": 2000
+    }
+  ],
+  "venueZones": [
+    { "zoneId": "ZON001", "venueId": "VEN001", "zoneName": "VIP", "color": "#f0b429", "rows": 4, "seatsPerRow": 10 },
+    { "zoneId": "ZON002", "venueId": "VEN001", "zoneName": "A", "color": "#06b6d4", "rows": 6, "seatsPerRow": 12 },
+    { "zoneId": "ZON003", "venueId": "VEN001", "zoneName": "B", "color": "#059669", "rows": 8, "seatsPerRow": 14 },
+    { "zoneId": "ZON004", "venueId": "VEN002", "zoneName": "Front", "color": "#f0b429", "rows": 5, "seatsPerRow": 10 },
+    { "zoneId": "ZON005", "venueId": "VEN002", "zoneName": "General", "color": "#06b6d4", "rows": 8, "seatsPerRow": 12 },
+    { "zoneId": "ZON006", "venueId": "VEN003", "zoneName": "Gold", "color": "#f0b429", "rows": 4, "seatsPerRow": 8 },
+    { "zoneId": "ZON007", "venueId": "VEN003", "zoneName": "Silver", "color": "#94a3b8", "rows": 6, "seatsPerRow": 10 },
+    { "zoneId": "ZON008", "venueId": "VEN004", "zoneName": "Main", "color": "#06b6d4", "rows": 10, "seatsPerRow": 12 }
+  ],
+  "categories": [
+    { "categoryId": "CAT001", "name": "Pop", "slug": "pop" },
+    { "categoryId": "CAT002", "name": "Rock", "slug": "rock" },
+    { "categoryId": "CAT003", "name": "Electronic", "slug": "electronic" },
+    { "categoryId": "CAT004", "name": "R&B / Soul", "slug": "rnb" },
+    { "categoryId": "CAT005", "name": "Indie", "slug": "indie" },
+    { "categoryId": "CAT006", "name": "Festival", "slug": "festival" }
+  ],
+  "banners": [
+    {
+      "bannerId": "BAN001",
+      "title": "LUNA WAVE World Tour 2026",
+      "subtitle": "Impact Arena — tickets on sale now",
+      "imageUrl": "https://images.unsplash.com/photo-1459749411175-04bf529e75ea?w=1600&q=80",
+      "eventId": "EVT001",
+      "active": true,
+      "sortOrder": 1
+    },
+    {
+      "bannerId": "BAN002",
+      "title": "NIGHT PARADE: Neon Session",
+      "subtitle": "Immersive electronic night at Thunder Dome",
+      "imageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1600&q=80",
+      "eventId": "EVT002",
+      "active": true,
+      "sortOrder": 2
+    },
+    {
+      "bannerId": "BAN003",
+      "title": "CITY LIGHTS Stadium Live",
+      "subtitle": "The biggest pop night of the year",
+      "imageUrl": "https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?w=1600&q=80",
+      "eventId": "EVT005",
+      "active": true,
+      "sortOrder": 3
+    }
+  ],
+  "events": [
+    {
+      "eventId": "EVT001",
+      "eventCode": "LW-2026-BKK",
+      "eventName": "LUNA WAVE World Tour Bangkok",
+      "description": "Experience the cinematic indie-pop spectacle. Full band, string section, and LED stage design.",
+      "organizerId": "ORG001",
+      "categoryId": "CAT005",
+      "artistIds": ["ART001"],
+      "bannerUrl": "https://images.unsplash.com/photo-1459749411175-04bf529e75ea?w=1200&q=80",
+      "status": "PUBLISHED",
+      "featured": true,
+      "terms": "อายุ 5 ปีขึ้นไปต้องมีบัตร / ห้ามนำกล้อง Professional เข้างาน / ประตูเปิด 17:00",
+      "minPrice": 2500,
+      "maxPrice": 8500
+    },
+    {
+      "eventId": "EVT002",
+      "eventCode": "NP-2026-NEON",
+      "eventName": "NIGHT PARADE Neon Session",
+      "description": "A night of electronic beats, lasers, and surround visuals.",
+      "organizerId": "ORG001",
+      "categoryId": "CAT003",
+      "artistIds": ["ART002"],
+      "bannerUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1200&q=80",
+      "status": "PUBLISHED",
+      "featured": true,
+      "terms": "18+ only / Re-entry ไม่ได้ / ห้ามนำอาหารและเครื่องดื่มเข้างาน",
+      "minPrice": 1800,
+      "maxPrice": 4500
+    },
+    {
+      "eventId": "EVT003",
+      "eventCode": "TE-2026-CM",
+      "eventName": "THE ECHOES Live in Chiang Mai",
+      "description": "Hometown rock night with special guests.",
+      "organizerId": "ORG002",
+      "categoryId": "CAT002",
+      "artistIds": ["ART003"],
+      "bannerUrl": "https://images.unsplash.com/photo-1506157786151-b8491531f063?w=1200&q=80",
+      "status": "PUBLISHED",
+      "featured": false,
+      "terms": "ประตูเปิด 16:30 / มีบัตรยืนและนั่ง",
+      "minPrice": 900,
+      "maxPrice": 2200
+    },
+    {
+      "eventId": "EVT004",
+      "eventCode": "SR-2026-CWL",
+      "eventName": "SOUL RIVER Orchestra Night",
+      "description": "R&B classics reimagined with a 40-piece orchestra.",
+      "organizerId": "ORG002",
+      "categoryId": "CAT004",
+      "artistIds": ["ART004"],
+      "bannerUrl": "https://images.unsplash.com/photo-1514320291840-b9a56c28f5b7?w=1200&q=80",
+      "status": "PUBLISHED",
+      "featured": true,
+      "terms": "Dress code: Smart Casual / ห้ามถ่ายวิดีโอระหว่างการแสดง",
+      "minPrice": 2000,
+      "maxPrice": 6000
+    },
+    {
+      "eventId": "EVT005",
+      "eventCode": "CL-2026-STADIUM",
+      "eventName": "CITY LIGHTS Stadium Live",
+      "description": "Stadium-scale pop production with guest artists.",
+      "organizerId": "ORG001",
+      "categoryId": "CAT001",
+      "artistIds": ["ART005", "ART001"],
+      "bannerUrl": "https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?w=1200&q=80",
+      "status": "PUBLISHED",
+      "featured": true,
+      "terms": "บัตรเด็กอายุต่ำกว่า 3 ปีเข้าฟรีไม่จองที่นั่ง / มี Shuttle Bus",
+      "minPrice": 1500,
+      "maxPrice": 12000
+    },
+    {
+      "eventId": "EVT006",
+      "eventCode": "FEST-2026-SUMMER",
+      "eventName": "Bangkok Summer Sound Festival",
+      "description": "Multi-stage festival featuring indie, electronic and pop acts.",
+      "organizerId": "ORG002",
+      "categoryId": "CAT006",
+      "artistIds": ["ART001", "ART002", "ART003"],
+      "bannerUrl": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=1200&q=80",
+      "status": "DRAFT",
+      "featured": false,
+      "terms": "Festival pass ไม่ระบุที่นั่ง / Rain or shine",
+      "minPrice": 1200,
+      "maxPrice": 3500
+    }
+  ],
+  "schedules": [
+    {
+      "scheduleId": "SCH001",
+      "eventId": "EVT001",
+      "venueId": "VEN001",
+      "startDate": "2026-12-15T19:00:00+07:00",
+      "endDate": "2026-12-15T22:30:00+07:00",
+      "doorsOpen": "2026-12-15T17:00:00+07:00",
+      "status": "ON_SALE"
+    },
+    {
+      "scheduleId": "SCH002",
+      "eventId": "EVT001",
+      "venueId": "VEN001",
+      "startDate": "2026-12-16T19:00:00+07:00",
+      "endDate": "2026-12-16T22:30:00+07:00",
+      "doorsOpen": "2026-12-16T17:00:00+07:00",
+      "status": "ON_SALE"
+    },
+    {
+      "scheduleId": "SCH003",
+      "eventId": "EVT002",
+      "venueId": "VEN002",
+      "startDate": "2026-11-28T20:00:00+07:00",
+      "endDate": "2026-11-28T23:30:00+07:00",
+      "doorsOpen": "2026-11-28T18:30:00+07:00",
+      "status": "ON_SALE"
+    },
+    {
+      "scheduleId": "SCH004",
+      "eventId": "EVT003",
+      "venueId": "VEN004",
+      "startDate": "2026-12-05T18:30:00+07:00",
+      "endDate": "2026-12-05T21:30:00+07:00",
+      "doorsOpen": "2026-12-05T16:30:00+07:00",
+      "status": "ON_SALE"
+    },
+    {
+      "scheduleId": "SCH005",
+      "eventId": "EVT004",
+      "venueId": "VEN003",
+      "startDate": "2027-01-10T19:30:00+07:00",
+      "endDate": "2027-01-10T22:00:00+07:00",
+      "doorsOpen": "2027-01-10T18:00:00+07:00",
+      "status": "ON_SALE"
+    },
+    {
+      "scheduleId": "SCH006",
+      "eventId": "EVT005",
+      "venueId": "VEN001",
+      "startDate": "2027-02-20T18:00:00+07:00",
+      "endDate": "2027-02-20T22:00:00+07:00",
+      "doorsOpen": "2027-02-20T15:00:00+07:00",
+      "status": "ON_SALE"
+    }
+  ],
+  "ticketTypes": [
+    { "ticketTypeId": "TT001", "typeCode": "VIP", "typeName": "VIP Seat" },
+    { "ticketTypeId": "TT002", "typeCode": "REGULAR", "typeName": "Regular Seat" },
+    { "ticketTypeId": "TT003", "typeCode": "STANDING", "typeName": "Standing" }
+  ],
+  "eventZones": [
+    { "eventZoneId": "EZ001", "scheduleId": "SCH001", "zoneId": "ZON001", "ticketTypeId": "TT001", "price": 8500 },
+    { "eventZoneId": "EZ002", "scheduleId": "SCH001", "zoneId": "ZON002", "ticketTypeId": "TT002", "price": 4500 },
+    { "eventZoneId": "EZ003", "scheduleId": "SCH001", "zoneId": "ZON003", "ticketTypeId": "TT002", "price": 2500 },
+    { "eventZoneId": "EZ004", "scheduleId": "SCH002", "zoneId": "ZON001", "ticketTypeId": "TT001", "price": 8500 },
+    { "eventZoneId": "EZ005", "scheduleId": "SCH002", "zoneId": "ZON002", "ticketTypeId": "TT002", "price": 4500 },
+    { "eventZoneId": "EZ006", "scheduleId": "SCH002", "zoneId": "ZON003", "ticketTypeId": "TT002", "price": 2500 },
+    { "eventZoneId": "EZ007", "scheduleId": "SCH003", "zoneId": "ZON004", "ticketTypeId": "TT001", "price": 4500 },
+    { "eventZoneId": "EZ008", "scheduleId": "SCH003", "zoneId": "ZON005", "ticketTypeId": "TT002", "price": 1800 },
+    { "eventZoneId": "EZ009", "scheduleId": "SCH004", "zoneId": "ZON008", "ticketTypeId": "TT002", "price": 1200 },
+    { "eventZoneId": "EZ010", "scheduleId": "SCH005", "zoneId": "ZON006", "ticketTypeId": "TT001", "price": 6000 },
+    { "eventZoneId": "EZ011", "scheduleId": "SCH005", "zoneId": "ZON007", "ticketTypeId": "TT002", "price": 2000 },
+    { "eventZoneId": "EZ012", "scheduleId": "SCH006", "zoneId": "ZON001", "ticketTypeId": "TT001", "price": 12000 },
+    { "eventZoneId": "EZ013", "scheduleId": "SCH006", "zoneId": "ZON002", "ticketTypeId": "TT002", "price": 5500 },
+    { "eventZoneId": "EZ014", "scheduleId": "SCH006", "zoneId": "ZON003", "ticketTypeId": "TT002", "price": 1500 }
+  ],
+  "inventory": [
+    { "inventoryId": "INV001", "eventZoneId": "EZ001", "totalQty": 40, "availableQty": 32, "soldQty": 8 },
+    { "inventoryId": "INV002", "eventZoneId": "EZ002", "totalQty": 72, "availableQty": 55, "soldQty": 17 },
+    { "inventoryId": "INV003", "eventZoneId": "EZ003", "totalQty": 112, "availableQty": 90, "soldQty": 22 },
+    { "inventoryId": "INV004", "eventZoneId": "EZ004", "totalQty": 40, "availableQty": 40, "soldQty": 0 },
+    { "inventoryId": "INV005", "eventZoneId": "EZ005", "totalQty": 72, "availableQty": 72, "soldQty": 0 },
+    { "inventoryId": "INV006", "eventZoneId": "EZ006", "totalQty": 112, "availableQty": 112, "soldQty": 0 },
+    { "inventoryId": "INV007", "eventZoneId": "EZ007", "totalQty": 50, "availableQty": 38, "soldQty": 12 },
+    { "inventoryId": "INV008", "eventZoneId": "EZ008", "totalQty": 96, "availableQty": 70, "soldQty": 26 },
+    { "inventoryId": "INV009", "eventZoneId": "EZ009", "totalQty": 120, "availableQty": 100, "soldQty": 20 },
+    { "inventoryId": "INV010", "eventZoneId": "EZ010", "totalQty": 32, "availableQty": 28, "soldQty": 4 },
+    { "inventoryId": "INV011", "eventZoneId": "EZ011", "totalQty": 60, "availableQty": 50, "soldQty": 10 },
+    { "inventoryId": "INV012", "eventZoneId": "EZ012", "totalQty": 40, "availableQty": 35, "soldQty": 5 },
+    { "inventoryId": "INV013", "eventZoneId": "EZ013", "totalQty": 72, "availableQty": 60, "soldQty": 12 },
+    { "inventoryId": "INV014", "eventZoneId": "EZ014", "totalQty": 112, "availableQty": 100, "soldQty": 12 }
+  ],
+  "promotions": [
+    {
+      "promotionId": "PRO001",
+      "promoCode": "EARLYBIRD10",
+      "discountType": "PERCENT",
+      "discountValue": 10,
+      "maxUsage": 100,
+      "usedCount": 12,
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-31",
+      "status": "ACTIVE",
+      "description": "ส่วนลด Early Bird 10%"
+    },
+    {
+      "promotionId": "PRO002",
+      "promoCode": "SAVE500",
+      "discountType": "FIXED",
+      "discountValue": 500,
+      "maxUsage": 50,
+      "usedCount": 5,
+      "validFrom": "2026-01-01",
+      "validTo": "2027-03-01",
+      "status": "ACTIVE",
+      "description": "ลดทันที 500 บาท"
+    }
+  ],
+  "systemSettings": [
+    { "settingId": "SET001", "settingKey": "SEAT_HOLD_MINUTES", "settingValue": "15" },
+    { "settingId": "SET002", "settingKey": "MAX_TICKETS_PER_BOOKING", "settingValue": "6" },
+    { "settingId": "SET003", "settingKey": "SERVICE_FEE_PERCENT", "settingValue": "5" },
+    { "settingId": "SET004", "settingKey": "CURRENCY", "settingValue": "THB" },
+    { "settingId": "SET005", "settingKey": "PAYMENT_GATEWAY", "settingValue": "MOCK_GATEWAY" }
+  ],
+  "bookings": [],
+  "bookingDetails": [],
+  "bookingSeats": [],
+  "seatHolds": [],
+  "payments": [],
+  "paymentTransactions": [],
+  "tickets": [],
+  "refunds": [],
+  "promotionUsage": [],
+  "checkInLogs": [],
+  "auditLogs": [],
+  "notifications": [],
+  "reviews": [],
+  "soldSeats": [
+    { "scheduleId": "SCH001", "seatId": "ZON001-A-01" },
+    { "scheduleId": "SCH001", "seatId": "ZON001-A-02" },
+    { "scheduleId": "SCH001", "seatId": "ZON002-B-05" },
+    { "scheduleId": "SCH001", "seatId": "ZON002-B-06" },
+    { "scheduleId": "SCH003", "seatId": "ZON004-A-01" },
+    { "scheduleId": "SCH003", "seatId": "ZON004-A-02" }
+  ]
+}
